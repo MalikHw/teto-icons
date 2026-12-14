@@ -11,6 +11,21 @@
                 <key>spriteOffset</key>
                 <string>{0,0}</string>
                 <key>spriteSize</key>
+                <string>{1,1}</string>
+                <key>spriteSourceSize</key>
+                <string>{1,1}</string>
+                <key>textureRect</key>
+                <string>{{0,0},{1,1}}</string>
+                <key>textureRotated</key>
+                <false/>
+            </dict>
+            <key>player_ball_117_extra_001.png</key>
+            <dict>
+                <key>aliases</key>
+                <array/>
+                <key>spriteOffset</key>
+                <string>{0,0}</string>
+                <key>spriteSize</key>
                 <string>{71,71}</string>
                 <key>spriteSourceSize</key>
                 <string>{71,71}</string>
